@@ -1,8 +1,5 @@
 Persona Age Verifier
- Periodically checks every connected player's account age against
- http://api.emulatornexus.com/v1/rome/persona/{name}/stats
- (same endpoint/calculation used by the accompanying Discord bot's
- /age command: i27_01 = days since Jan 1, 2008 = account creation date).
+ Periodically checks every connected player's account age against Nexus backend.
 
  Players whose lookup fails (persona not found / API error) are
  treated as "too new to play" and permanently banned.
