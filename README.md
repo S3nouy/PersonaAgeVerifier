@@ -29,3 +29,4 @@ before banning by default - see "Retry Once Before Banning" below.
 Nameban, matching the ban style used elsewhere in this codebase.
 Verify this behaves as expected on your server/build before
 relying on it unattended.
+<img width="1088" height="287" alt="image" src="https://github.com/user-attachments/assets/4ca0ecc3-3e38-4704-bcfb-0eb893e5c37d" />
